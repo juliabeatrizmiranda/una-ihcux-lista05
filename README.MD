@@ -1,0 +1,1 @@
+O sistema aplica heurísticas de UX ao informar o usuário sobre o andamento do processo (status), evitar falhas com tratamento de erros (prevenção de erros) e apresentar uma interface organizada e visualmente clara com uso de cores e estrutura (estética minimalista).
